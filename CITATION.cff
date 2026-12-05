@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "AIoT-Based ANFIS Framework for Oxygen Flow Rate and FiO2 Estimation in High-Flow Oxygen Therapy: code, models and results"
+authors:
+  - family-names: Konghuayrob
+    given-names: Poom
+    affiliation: "King Mongkut's Institute of Technology Ladkrabang"
+  - family-names: Srimat
+    given-names: Suriyan
+    affiliation: "King Mongkut's Institute of Technology Ladkrabang"
+  - family-names: Kaitwanidvilai
+    given-names: Somyot
+    affiliation: "King Mongkut's Institute of Technology Ladkrabang"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-05"

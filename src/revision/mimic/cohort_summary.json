@@ -1,0 +1,35 @@
+{
+  "hours": 133291,
+  "hours_complete": 128734,
+  "stays": 3981,
+  "subjects": 3633,
+  "episodes": 6393,
+  "split_subjects": {
+    "train": 2561,
+    "test": 542,
+    "val": 530
+  },
+  "split_hours_complete": {
+    "train": 91324,
+    "test": 19654,
+    "val": 17756
+  },
+  "groups_subjects": {
+    "pneumonia": 1662,
+    "covid19": 366,
+    "copd": 780,
+    "heart_failure": 1393,
+    "sepsis": 1213,
+    "ards": 259
+  },
+  "median_age": 66.0,
+  "female_pct": 40.73768235617947,
+  "medians": {
+    "spo2": 95.0,
+    "rr": 22.0,
+    "fio2": 60.0,
+    "flow": 40.0
+  },
+  "spo2_85_90_hours": 8636,
+  "episode_hours_median": 11.0
+}

@@ -1,0 +1,366 @@
+{
+  "recruitment ON (paper), noise 0.0": {
+    "ANFIS (paper)": {
+      "in_band": 68.19444274902344,
+      "iqr": [
+        59.548614501953125,
+        76.31944274902344
+      ],
+      "below_90": 0.0,
+      "above_96": 27.083332061767578
+    },
+    "PI kp0.5 filter1": {
+      "in_band": 81.66666412353516,
+      "iqr": [
+        77.56944274902344,
+        87.5
+      ],
+      "below_90": 0.0,
+      "above_96": 16.25,
+      "anfis_worse": 171,
+      "ties": 21,
+      "mean_in_band": 83.27152252197266,
+      "anfis_mean_in_band": 69.13958740234375,
+      "anfis_minus": -9.236114501953125,
+      "anfis_better": 8,
+      "p": 1.5786487745222365e-29
+    },
+    "Manual 5 min": {
+      "in_band": 72.08333587646484,
+      "iqr": [
+        67.32638549804688,
+        78.22916412353516
+      ],
+      "below_90": 0.0,
+      "above_96": 22.5,
+      "anfis_worse": 126,
+      "ties": 1,
+      "mean_in_band": 72.94721984863281,
+      "anfis_mean_in_band": 69.13958740234375,
+      "anfis_minus": -3.6111106872558594,
+      "anfis_better": 73,
+      "p": 0.00038017135722537683
+    },
+    "Manual 15 min": {
+      "in_band": 25.833332061767578,
+      "iqr": [
+        11.70138931274414,
+        44.20138931274414
+      ],
+      "below_90": 0.0,
+      "above_96": 70.20833587646484,
+      "anfis_worse": 6,
+      "ties": 0,
+      "mean_in_band": 29.015972137451172,
+      "anfis_mean_in_band": 69.13958740234375,
+      "anfis_minus": 42.43055725097656,
+      "anfis_better": 194,
+      "p": 3.2312006009293483e-34
+    },
+    "Manual 30 min": {
+      "in_band": 8.333333969116211,
+      "iqr": [
+        0.0,
+        18.4375
+      ],
+      "below_90": 0.0,
+      "above_96": 90.0,
+      "anfis_worse": 4,
+      "ties": 0,
+      "mean_in_band": 13.829166412353516,
+      "anfis_mean_in_band": 69.13958740234375,
+      "anfis_minus": 57.638893127441406,
+      "anfis_better": 196,
+      "p": 2.028758631382037e-34
+    },
+    "Manual 60 min": {
+      "in_band": 8.333333969116211,
+      "iqr": [
+        0.0,
+        17.08333396911621
+      ],
+      "below_90": 0.0,
+      "above_96": 90.0,
+      "anfis_worse": 4,
+      "ties": 0,
+      "mean_in_band": 12.16805648803711,
+      "anfis_mean_in_band": 69.13958740234375,
+      "anfis_minus": 58.05555725097656,
+      "anfis_better": 196,
+      "p": 1.7720234510587612e-34
+    }
+  },
+  "recruitment ON (paper), noise 1.5": {
+    "ANFIS (paper)": {
+      "in_band": 66.04167175292969,
+      "iqr": [
+        56.38888931274414,
+        74.82638549804688
+      ],
+      "below_90": 0.0,
+      "above_96": 28.33333396911621
+    },
+    "PI kp0.5 filter1": {
+      "in_band": 81.45833587646484,
+      "iqr": [
+        77.22222137451172,
+        87.11805725097656
+      ],
+      "below_90": 0.0,
+      "above_96": 16.25,
+      "anfis_worse": 180,
+      "ties": 15,
+      "mean_in_band": 83.06388854980469,
+      "anfis_mean_in_band": 65.44027709960938,
+      "anfis_minus": -10.277780532836914,
+      "anfis_better": 5,
+      "p": 3.3277044109728606e-31
+    },
+    "Manual 5 min": {
+      "in_band": 66.52777862548828,
+      "iqr": [
+        57.88194274902344,
+        74.65277862548828
+      ],
+      "below_90": 0.0,
+      "above_96": 30.69444465637207,
+      "anfis_worse": 98,
+      "ties": 4,
+      "mean_in_band": 67.18055725097656,
+      "anfis_mean_in_band": 65.44027709960938,
+      "anfis_minus": 0.0,
+      "anfis_better": 98,
+      "p": 0.3672084829577572
+    },
+    "Manual 15 min": {
+      "in_band": 15.55555534362793,
+      "iqr": [
+        5.24305534362793,
+        32.1875
+      ],
+      "below_90": 0.0,
+      "above_96": 82.08332824707031,
+      "anfis_worse": 11,
+      "ties": 0,
+      "mean_in_band": 21.919443130493164,
+      "anfis_mean_in_band": 65.44027709960938,
+      "anfis_minus": 46.875,
+      "anfis_better": 189,
+      "p": 1.0349654903718958e-33
+    },
+    "Manual 30 min": {
+      "in_band": 8.19444465637207,
+      "iqr": [
+        0.0,
+        17.8125
+      ],
+      "below_90": 0.0,
+      "above_96": 88.95832824707031,
+      "anfis_worse": 10,
+      "ties": 0,
+      "mean_in_band": 14.620833396911621,
+      "anfis_mean_in_band": 65.44027709960938,
+      "anfis_minus": 55.34722137451172,
+      "anfis_better": 190,
+      "p": 5.535429393359581e-34
+    },
+    "Manual 60 min": {
+      "in_band": 8.19444465637207,
+      "iqr": [
+        0.0,
+        17.08333396911621
+      ],
+      "below_90": 0.0,
+      "above_96": 88.95832824707031,
+      "anfis_worse": 5,
+      "ties": 0,
+      "mean_in_band": 12.720832824707031,
+      "anfis_mean_in_band": 65.44027709960938,
+      "anfis_minus": 55.902774810791016,
+      "anfis_better": 195,
+      "p": 2.2883794999553915e-34
+    }
+  },
+  "recruitment OFF (data-consistent), noise 0.0": {
+    "ANFIS (paper)": {
+      "in_band": 85.48611450195312,
+      "iqr": [
+        76.73611450195312,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0
+    },
+    "PI kp0.5 filter1": {
+      "in_band": 91.25,
+      "iqr": [
+        85.06944274902344,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 106,
+      "ties": 94,
+      "mean_in_band": 75.61944580078125,
+      "anfis_mean_in_band": 72.58680725097656,
+      "anfis_minus": -0.97222900390625,
+      "anfis_better": 0,
+      "p": 3.9825619176615765e-19
+    },
+    "Manual 5 min": {
+      "in_band": 89.02777862548828,
+      "iqr": [
+        74.27083587646484,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 72,
+      "ties": 94,
+      "mean_in_band": 73.07431030273438,
+      "anfis_mean_in_band": 72.58680725097656,
+      "anfis_minus": 0.0,
+      "anfis_better": 34,
+      "p": 0.0006634445222366458
+    },
+    "Manual 15 min": {
+      "in_band": 73.05555725097656,
+      "iqr": [
+        28.33333396911621,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 15,
+      "ties": 94,
+      "mean_in_band": 60.311805725097656,
+      "anfis_mean_in_band": 72.58680725097656,
+      "anfis_minus": 0.0,
+      "anfis_better": 91,
+      "p": 2.0720119443191966e-17
+    },
+    "Manual 30 min": {
+      "in_band": 48.125,
+      "iqr": [
+        0.0,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 15,
+      "ties": 94,
+      "mean_in_band": 47.54305648803711,
+      "anfis_mean_in_band": 72.58680725097656,
+      "anfis_minus": 0.0,
+      "anfis_better": 91,
+      "p": 1.712624342184494e-17
+    },
+    "Manual 60 min": {
+      "in_band": 0.0,
+      "iqr": [
+        0.0,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 15,
+      "ties": 94,
+      "mean_in_band": 39.7611083984375,
+      "anfis_mean_in_band": 72.58680725097656,
+      "anfis_minus": 0.0,
+      "anfis_better": 91,
+      "p": 1.7105954056235443e-17
+    }
+  },
+  "recruitment OFF (data-consistent), noise 1.5": {
+    "ANFIS (paper)": {
+      "in_band": 85.34722137451172,
+      "iqr": [
+        75.38194274902344,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0
+    },
+    "PI kp0.5 filter1": {
+      "in_band": 90.69444274902344,
+      "iqr": [
+        84.54861450195312,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 106,
+      "ties": 94,
+      "mean_in_band": 75.52708435058594,
+      "anfis_mean_in_band": 72.31041717529297,
+      "anfis_minus": -1.25,
+      "anfis_better": 0,
+      "p": 3.9823619758013223e-19
+    },
+    "Manual 5 min": {
+      "in_band": 84.375,
+      "iqr": [
+        67.56944274902344,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 38,
+      "ties": 94,
+      "mean_in_band": 70.77430725097656,
+      "anfis_mean_in_band": 72.31041717529297,
+      "anfis_minus": 0.0,
+      "anfis_better": 68,
+      "p": 4.346974563403861e-05
+    },
+    "Manual 15 min": {
+      "in_band": 58.54166793823242,
+      "iqr": [
+        0.0,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 13,
+      "ties": 94,
+      "mean_in_band": 53.24861145019531,
+      "anfis_mean_in_band": 72.31041717529297,
+      "anfis_minus": 0.0,
+      "anfis_better": 93,
+      "p": 7.047448754207543e-18
+    },
+    "Manual 30 min": {
+      "in_band": 0.0,
+      "iqr": [
+        0.0,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 13,
+      "ties": 94,
+      "mean_in_band": 40.63471984863281,
+      "anfis_mean_in_band": 72.31041717529297,
+      "anfis_minus": 0.0,
+      "anfis_better": 93,
+      "p": 5.130536558602743e-18
+    },
+    "Manual 60 min": {
+      "in_band": 0.0,
+      "iqr": [
+        0.0,
+        100.0
+      ],
+      "below_90": 0.0,
+      "above_96": 0.0,
+      "anfis_worse": 13,
+      "ties": 94,
+      "mean_in_band": 35.95277786254883,
+      "anfis_mean_in_band": 72.31041717529297,
+      "anfis_minus": 0.0,
+      "anfis_better": 93,
+      "p": 5.128122254410902e-18
+    }
+  }
+}

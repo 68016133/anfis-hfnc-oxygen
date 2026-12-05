@@ -1,0 +1,117 @@
+{
+  "patient_model": {
+    "tau_spo2_min": 3.0,
+    "tau_rr_min": 5.0,
+    "sensor_delay_min": 0.5,
+    "shunt_initial": 0.3642,
+    "shunt_floor": 0.2185,
+    "tau_recruit_min": 20.0
+  },
+  "timeseries": [
+    {
+      "t": 0,
+      "spo2_ai": 90.0,
+      "fio2_ai": 66.0,
+      "flow_ai": 48.0,
+      "spo2_manual": 90.0,
+      "fio2_manual": 66.0,
+      "flow_manual": 48.0
+    },
+    {
+      "t": 10,
+      "spo2_ai": 93.4,
+      "fio2_ai": 74.7,
+      "flow_ai": 49.8,
+      "spo2_manual": 94.0,
+      "fio2_manual": 76.0,
+      "flow_manual": 58.0
+    },
+    {
+      "t": 20,
+      "spo2_ai": 95.7,
+      "fio2_ai": 72.2,
+      "flow_ai": 46.1,
+      "spo2_manual": 96.7,
+      "fio2_manual": 76.0,
+      "flow_manual": 58.0
+    },
+    {
+      "t": 30,
+      "spo2_ai": 96.2,
+      "fio2_ai": 65.5,
+      "flow_ai": 41.1,
+      "spo2_manual": 96.9,
+      "fio2_manual": 66.0,
+      "flow_manual": 48.0
+    },
+    {
+      "t": 45,
+      "spo2_ai": 95.8,
+      "fio2_ai": 55.5,
+      "flow_ai": 33.6,
+      "spo2_manual": 95.7,
+      "fio2_manual": 51.0,
+      "flow_manual": 33.0
+    },
+    {
+      "t": 60,
+      "spo2_ai": 95.2,
+      "fio2_ai": 48.8,
+      "flow_ai": 30.0,
+      "spo2_manual": 95.9,
+      "fio2_manual": 51.0,
+      "flow_manual": 33.0
+    },
+    {
+      "t": 90,
+      "spo2_ai": 94.8,
+      "fio2_ai": 42.3,
+      "flow_ai": 30.0,
+      "spo2_manual": 95.6,
+      "fio2_manual": 46.0,
+      "flow_manual": 30.0
+    },
+    {
+      "t": 120,
+      "spo2_ai": 94.7,
+      "fio2_ai": 39.4,
+      "flow_ai": 30.0,
+      "spo2_manual": 95.8,
+      "fio2_manual": 46.0,
+      "flow_manual": 30.0
+    }
+  ],
+  "manual": {
+    "time_to_92_min": 5.7,
+    "time_to_96_min": 16.8,
+    "pct_time_in_92_96": 72.7,
+    "pct_time_spo2_above_96": 22.6,
+    "peak_fio2": 76.0,
+    "mean_fio2": 55.0,
+    "final_spo2": 95.8,
+    "final_fio2": 46.0,
+    "final_flow": 30.0
+  },
+  "static": {
+    "time_to_92_min": 23.8,
+    "time_to_96_min": null,
+    "pct_time_in_92_96": 80.2,
+    "pct_time_spo2_above_96": 0.0,
+    "peak_fio2": 66.0,
+    "mean_fio2": 44.8,
+    "final_spo2": 94.9,
+    "final_fio2": 41.4,
+    "final_flow": 32.2
+  },
+  "ai": {
+    "time_to_92_min": 6.5,
+    "time_to_96_min": 24.0,
+    "pct_time_in_92_96": 82.1,
+    "pct_time_spo2_above_96": 12.5,
+    "peak_fio2": 74.8,
+    "mean_fio2": 53.3,
+    "final_spo2": 94.7,
+    "final_fio2": 39.4,
+    "final_flow": 30.0
+  }
+}

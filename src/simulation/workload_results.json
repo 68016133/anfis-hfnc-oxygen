@@ -1,0 +1,248 @@
+{
+  "cohort": [
+    {
+      "shunt": 0.25,
+      "tau_recruit_min": 12.0
+    },
+    {
+      "shunt": 0.25,
+      "tau_recruit_min": 20.0
+    },
+    {
+      "shunt": 0.25,
+      "tau_recruit_min": 35.0
+    },
+    {
+      "shunt": 0.3,
+      "tau_recruit_min": 12.0
+    },
+    {
+      "shunt": 0.3,
+      "tau_recruit_min": 20.0
+    },
+    {
+      "shunt": 0.3,
+      "tau_recruit_min": 35.0
+    },
+    {
+      "shunt": 0.36,
+      "tau_recruit_min": 12.0
+    },
+    {
+      "shunt": 0.36,
+      "tau_recruit_min": 20.0
+    },
+    {
+      "shunt": 0.36,
+      "tau_recruit_min": 35.0
+    },
+    {
+      "shunt": 0.42,
+      "tau_recruit_min": 12.0
+    },
+    {
+      "shunt": 0.42,
+      "tau_recruit_min": 20.0
+    },
+    {
+      "shunt": 0.42,
+      "tau_recruit_min": 35.0
+    }
+  ],
+  "duration_min": 120.0,
+  "band": [
+    92.0,
+    96.0
+  ],
+  "summary": {
+    "ai": {
+      "in_band_pct": [
+        73.3,
+        14.3
+      ],
+      "hypoxaemia_pct": [
+        3.7,
+        4.2
+      ],
+      "hyperoxaemia_pct": [
+        23.0,
+        15.0
+      ],
+      "mean_fio2": [
+        49.2,
+        11.6
+      ],
+      "interventions": [
+        0.0,
+        0.0
+      ]
+    },
+    "manual_5min": {
+      "in_band_pct": [
+        75.6,
+        4.9
+      ],
+      "hypoxaemia_pct": [
+        3.9,
+        4.7
+      ],
+      "hyperoxaemia_pct": [
+        20.6,
+        4.2
+      ],
+      "mean_fio2": [
+        50.4,
+        11.9
+      ],
+      "interventions": [
+        7.4,
+        1.0
+      ]
+    },
+    "manual_15min": {
+      "in_band_pct": [
+        31.1,
+        17.1
+      ],
+      "hypoxaemia_pct": [
+        4.7,
+        6.1
+      ],
+      "hyperoxaemia_pct": [
+        64.3,
+        21.0
+      ],
+      "mean_fio2": [
+        54.2,
+        8.8
+      ],
+      "interventions": [
+        6.4,
+        1.2
+      ]
+    },
+    "manual_30min": {
+      "in_band_pct": [
+        12.9,
+        11.4
+      ],
+      "hypoxaemia_pct": [
+        5.0,
+        6.9
+      ],
+      "hyperoxaemia_pct": [
+        82.1,
+        17.8
+      ],
+      "mean_fio2": [
+        60.9,
+        5.5
+      ],
+      "interventions": [
+        3.4,
+        0.6
+      ]
+    },
+    "manual_60min": {
+      "in_band_pct": [
+        11.3,
+        10.0
+      ],
+      "hypoxaemia_pct": [
+        5.0,
+        6.9
+      ],
+      "hyperoxaemia_pct": [
+        83.7,
+        16.5
+      ],
+      "mean_fio2": [
+        65.0,
+        4.4
+      ],
+      "interventions": [
+        1.7,
+        0.5
+      ]
+    }
+  },
+  "representative_case": {
+    "shunt": 0.36,
+    "tau_recruit_min": 20.0,
+    "manual_interval_min": 30.0
+  },
+  "representative_timeseries": [
+    {
+      "t": 0,
+      "spo2_ai": 90.3,
+      "spo2_manual": 90.3,
+      "fio2_ai": 66.0,
+      "fio2_manual": 66.0,
+      "flow_ai": 48.0,
+      "flow_manual": 48.0
+    },
+    {
+      "t": 10,
+      "spo2_ai": 93.6,
+      "spo2_manual": 93.6,
+      "fio2_ai": 73.8,
+      "fio2_manual": 71.0,
+      "flow_ai": 49.2,
+      "flow_manual": 53.0
+    },
+    {
+      "t": 20,
+      "spo2_ai": 95.7,
+      "spo2_manual": 95.9,
+      "fio2_ai": 71.0,
+      "fio2_manual": 71.0,
+      "flow_ai": 45.5,
+      "flow_manual": 53.0
+    },
+    {
+      "t": 30,
+      "spo2_ai": 96.1,
+      "spo2_manual": 97.4,
+      "fio2_ai": 64.3,
+      "fio2_manual": 71.0,
+      "flow_ai": 40.5,
+      "flow_manual": 53.0
+    },
+    {
+      "t": 45,
+      "spo2_ai": 95.7,
+      "spo2_manual": 97.8,
+      "fio2_ai": 54.6,
+      "fio2_manual": 66.0,
+      "flow_ai": 33.0,
+      "flow_manual": 48.0
+    },
+    {
+      "t": 60,
+      "spo2_ai": 95.2,
+      "spo2_manual": 98.4,
+      "fio2_ai": 48.1,
+      "fio2_manual": 66.0,
+      "flow_ai": 30.0,
+      "flow_manual": 48.0
+    },
+    {
+      "t": 90,
+      "spo2_ai": 94.8,
+      "spo2_manual": 98.2,
+      "fio2_ai": 41.8,
+      "fio2_manual": 61.0,
+      "flow_ai": 30.0,
+      "flow_manual": 43.0
+    },
+    {
+      "t": 120,
+      "spo2_ai": 94.7,
+      "spo2_manual": 97.7,
+      "fio2_ai": 38.9,
+      "fio2_manual": 56.0,
+      "flow_ai": 30.0,
+      "flow_manual": 38.0
+    }
+  ]
+}

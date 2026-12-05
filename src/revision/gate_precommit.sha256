@@ -1,0 +1,16 @@
+af8ca279c8b71e570ec53f69d7572c77fddd31c8982ca5ff5d512801db30f0f2  gate_optimize_anfis.PRECOMMIT-2026-11-15.py
+Sun Nov 15 12:35:56 +07 2026
+26f9ea983b47ad54793370d50a99a259156403e5660749dcc48cd1d0648d733a  gate_optimize_anfis.AMENDMENT1-2026-11-15.py
+Sun Nov 15 12:38:16 +07 2026
+7c9a7038e7cdb9944f99a063e64e476909604b77bc01942bf26266e0a6e629e5  gate_optimize_anfis.AMENDMENT2-2026-11-15.py
+Sun Nov 15 12:39:46 +07 2026
+ce424c7b978f35ad243de0a3d55ddd4dc7be6b14f7802394f151c8565b46b046  gate_v2_optimize_anfis.PRECOMMIT-2026-11-15.py
+Sun Nov 15 13:14:37 +07 2026
+v1 VOID: rule violations, see check_rules.json
+cb486b97235e2c6a19c13706089d5189e7b65712726d5cae8f9dcd634b833479  gate_v2_optimize_anfis.AMENDMENT1-2026-11-15.py
+Sun Nov 15 13:16:11 +07 2026
+51ef98033769886ee2094998d43c3e4e01badc8700d31564bd4e12ed1382e0ae  gate_v2_AMENDMENT2.md
+Sun Nov 15 13:22:02 +07 2026
+6bc116514a3fab89ff1f02466f3738e7fe5437c5b3d3e2cbaead390cb7226a37  gate_s_safety_layer.py
+Sun Nov 15 17:30:18 +07 2026
+NOTE gate_s: hash recorded AFTER the --quick smoke test was seen; the criteria text was written before it and not changed.

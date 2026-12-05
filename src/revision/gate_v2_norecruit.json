@@ -1,0 +1,180 @@
+{
+  "rows": [
+    {
+      "lam": 0.0,
+      "anfis": {
+        "in_band": 86.80555555555556,
+        "tv": 236.85865783691406,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 23.888888888888886,
+      "best_pi": {
+        "in_band": 91.04166666666666,
+        "tv": 40.332000732421875,
+        "below_90": 0.0,
+        "kp": 0.75,
+        "ki": 0.0,
+        "filter_min": 2.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 21.25,
+      "v2_original_passes": true,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    },
+    {
+      "lam": 0.05,
+      "anfis": {
+        "in_band": 86.52777777777779,
+        "tv": 145.25979614257812,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 24.444444444444443,
+      "best_pi": {
+        "in_band": 91.04166666666666,
+        "tv": 40.332000732421875,
+        "below_90": 0.0,
+        "kp": 0.75,
+        "ki": 0.0,
+        "filter_min": 2.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 21.25,
+      "v2_original_passes": true,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    },
+    {
+      "lam": 0.1,
+      "anfis": {
+        "in_band": 80.69444444444444,
+        "tv": 115.8124008178711,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 25.0,
+      "best_pi": {
+        "in_band": 91.04166666666666,
+        "tv": 40.332000732421875,
+        "below_90": 0.0,
+        "kp": 0.75,
+        "ki": 0.0,
+        "filter_min": 2.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 21.25,
+      "v2_original_passes": true,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    },
+    {
+      "lam": 0.2,
+      "anfis": {
+        "in_band": 37.986111111111114,
+        "tv": 87.67992401123047,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 26.180555555555554,
+      "best_pi": {
+        "in_band": 91.04166666666666,
+        "tv": 40.332000732421875,
+        "below_90": 0.0,
+        "kp": 0.75,
+        "ki": 0.0,
+        "filter_min": 2.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 21.25,
+      "v2_original_passes": false,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    },
+    {
+      "lam": 0.4,
+      "anfis": {
+        "in_band": 9.51388888888889,
+        "tv": 66.23939514160156,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 36.52777777777777,
+      "best_pi": {
+        "in_band": 91.04166666666666,
+        "tv": 40.332000732421875,
+        "below_90": 0.0,
+        "kp": 0.75,
+        "ki": 0.0,
+        "filter_min": 2.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 21.25,
+      "v2_original_passes": false,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    },
+    {
+      "lam": 0.8,
+      "anfis": {
+        "in_band": 9.23611111111111,
+        "tv": 48.15938186645508,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 66.94444444444444,
+      "best_pi": {
+        "in_band": 91.04166666666666,
+        "tv": 40.332000732421875,
+        "below_90": 0.0,
+        "kp": 0.75,
+        "ki": 0.0,
+        "filter_min": 2.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 21.25,
+      "v2_original_passes": false,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    },
+    {
+      "lam": 1.6,
+      "anfis": {
+        "in_band": 0.0,
+        "tv": 33.204345703125,
+        "below_90": 0.0
+      },
+      "anfis_det_below90": 64.16666666666667,
+      "best_pi": {
+        "in_band": 89.93055555555556,
+        "tv": 32.824981689453125,
+        "below_90": 0.0,
+        "kp": 0.5,
+        "ki": 0.0,
+        "filter_min": 4.0,
+        "wean": 0.0,
+        "f_th": null
+      },
+      "best_pi_det_below90": 22.361111111111114,
+      "v2_original_passes": false,
+      "cond_a": false,
+      "cond_b": false,
+      "cond_d": false,
+      "passes_with_E": false
+    }
+  ],
+  "gate_v2_passes_with_E": false
+}

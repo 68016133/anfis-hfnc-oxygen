@@ -1,0 +1,149 @@
+{
+  "n_patients": 200,
+  "seed": 42,
+  "duration_min": 120.0,
+  "band": [
+    92.0,
+    96.0
+  ],
+  "priors": {
+    "shunt": "U(0.20,0.45)",
+    "tau_recruit_min": "logU(8,40)",
+    "tau_spo2_min": "U(2,5)",
+    "sensor_delay_s": "U(20,60)",
+    "initial_fio2_pct": "U(50,80)",
+    "initial_flow_lpm": "U(40,60)"
+  },
+  "summary": {
+    "ANFIS, autonomous": {
+      "in_band": [
+        66.9,
+        58.9,
+        72.7
+      ],
+      "hypoxaemia": [
+        0.0,
+        0.0,
+        7.2
+      ],
+      "hyperoxaemia": [
+        27.6,
+        22.0,
+        39.7
+      ],
+      "interventions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Manual, every 5 min": {
+      "in_band": [
+        73.2,
+        68.7,
+        77.1
+      ],
+      "hypoxaemia": [
+        0.0,
+        0.0,
+        7.6
+      ],
+      "hyperoxaemia": [
+        22.8,
+        17.7,
+        28.3
+      ],
+      "interventions": [
+        7.0,
+        6.0,
+        9.0
+      ],
+      "vs_anfis": {
+        "median_difference": -4.5,
+        "patients_controller_better": 55,
+        "p_value": 1.474079286166184e-11
+      }
+    },
+    "Manual, every 15 min": {
+      "in_band": [
+        25.7,
+        10.0,
+        45.8
+      ],
+      "hypoxaemia": [
+        0.0,
+        0.0,
+        8.6
+      ],
+      "hyperoxaemia": [
+        71.4,
+        47.4,
+        89.5
+      ],
+      "interventions": [
+        7.0,
+        5.0,
+        7.0
+      ],
+      "vs_anfis": {
+        "median_difference": 40.4,
+        "patients_controller_better": 191,
+        "p_value": 8.657195170048463e-34
+      }
+    },
+    "Manual, every 30 min": {
+      "in_band": [
+        7.1,
+        0.0,
+        19.8
+      ],
+      "hypoxaemia": [
+        0.0,
+        0.0,
+        8.6
+      ],
+      "hyperoxaemia": [
+        91.4,
+        73.5,
+        100.0
+      ],
+      "interventions": [
+        4.0,
+        3.0,
+        4.0
+      ],
+      "vs_anfis": {
+        "median_difference": 56.0,
+        "patients_controller_better": 197,
+        "p_value": 2.187388095966528e-34
+      }
+    },
+    "Manual, every 60 min": {
+      "in_band": [
+        7.1,
+        0.0,
+        15.1
+      ],
+      "hypoxaemia": [
+        0.0,
+        0.0,
+        8.6
+      ],
+      "hyperoxaemia": [
+        91.4,
+        77.9,
+        100.0
+      ],
+      "interventions": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "vs_anfis": {
+        "median_difference": 57.2,
+        "patients_controller_better": 196,
+        "p_value": 1.9395635974172208e-34
+      }
+    }
+  }
+}

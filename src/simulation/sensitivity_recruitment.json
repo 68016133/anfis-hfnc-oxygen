@@ -1,0 +1,64 @@
+{
+  "duration_min": 120.0,
+  "band": [
+    92.0,
+    96.0
+  ],
+  "cohort": 12,
+  "baseline_floor_fraction": 0.6,
+  "tau_recruit_baseline_min": 20.0,
+  "results": {
+    "shunt falls to 40% of start": {
+      "floor_fraction": 0.4,
+      "ai_in_band": 42.3,
+      "ai_hypoxaemia": 3.0,
+      "manual_in_band": {
+        "5": 63.6,
+        "15": 5.7,
+        "30": 6.0,
+        "60": 6.0
+      },
+      "ai_beats_routine_intervals": true,
+      "worst_case_patients_won": 11
+    },
+    "shunt falls to 60% of start": {
+      "floor_fraction": 0.6,
+      "ai_in_band": 73.3,
+      "ai_hypoxaemia": 3.7,
+      "manual_in_band": {
+        "5": 75.6,
+        "15": 31.1,
+        "30": 12.9,
+        "60": 11.3
+      },
+      "ai_beats_routine_intervals": true,
+      "worst_case_patients_won": 12
+    },
+    "shunt falls to 80% of start": {
+      "floor_fraction": 0.8,
+      "ai_in_band": 89.1,
+      "ai_hypoxaemia": 5.2,
+      "manual_in_band": {
+        "5": 86.9,
+        "15": 71.1,
+        "30": 51.5,
+        "60": 41.7
+      },
+      "ai_beats_routine_intervals": true,
+      "worst_case_patients_won": 11
+    },
+    "no recruitment": {
+      "floor_fraction": 1.0,
+      "ai_in_band": 68.7,
+      "ai_hypoxaemia": 28.2,
+      "manual_in_band": {
+        "5": 70.1,
+        "15": 62.0,
+        "30": 49.5,
+        "60": 25.0
+      },
+      "ai_beats_routine_intervals": true,
+      "worst_case_patients_won": 6
+    }
+  }
+}

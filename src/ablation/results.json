@@ -1,0 +1,70 @@
+{
+  "dataset": "control_dataset_100000.csv",
+  "seed": 42,
+  "duration_min": 120.0,
+  "band": [
+    92.0,
+    96.0
+  ],
+  "cohort": 12,
+  "results": {
+    "A. proposed (SpO2, RR, FiO2cur; 2 MF)": {
+      "inputs": [
+        "SpO2",
+        "RR",
+        "FiO2cur"
+      ],
+      "spo2_mfs": 2,
+      "rate_fio2_rmse": 0.2753,
+      "rate_fio2_r2": 0.9414,
+      "rate_flow_rmse": 0.1428,
+      "rate_flow_r2": 0.9371,
+      "in_band_pct": 73.3,
+      "in_band_sd": 14.3,
+      "hypoxaemia_pct": 3.7
+    },
+    "B. without current FiO2": {
+      "inputs": [
+        "SpO2",
+        "RR"
+      ],
+      "spo2_mfs": 2,
+      "rate_fio2_rmse": 0.3444,
+      "rate_fio2_r2": 0.9083,
+      "rate_flow_rmse": 0.1564,
+      "rate_flow_r2": 0.9245,
+      "in_band_pct": 70.7,
+      "in_band_sd": 12.6,
+      "hypoxaemia_pct": 3.7
+    },
+    "C. without RR": {
+      "inputs": [
+        "SpO2",
+        "FiO2cur"
+      ],
+      "spo2_mfs": 2,
+      "rate_fio2_rmse": 0.2815,
+      "rate_fio2_r2": 0.9388,
+      "rate_flow_rmse": 0.1748,
+      "rate_flow_r2": 0.9057,
+      "in_band_pct": 74.5,
+      "in_band_sd": 14.6,
+      "hypoxaemia_pct": 3.8
+    },
+    "D. three MFs on SpO2 (dead band)": {
+      "inputs": [
+        "SpO2",
+        "RR",
+        "FiO2cur"
+      ],
+      "spo2_mfs": 3,
+      "rate_fio2_rmse": 0.1732,
+      "rate_fio2_r2": 0.9768,
+      "rate_flow_rmse": 0.0864,
+      "rate_flow_r2": 0.9769,
+      "in_band_pct": 53.6,
+      "in_band_sd": 9.0,
+      "hypoxaemia_pct": 3.8
+    }
+  }
+}

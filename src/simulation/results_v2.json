@@ -1,0 +1,99 @@
+{
+  "controller": "error-driven ANFIS (SpO2, RR, FiO2cur) -> rates",
+  "assumptions": {
+    "tau_spo2_min": 3.0,
+    "tau_rr_min": 5.0,
+    "sensor_delay_min": 0.5,
+    "shunt_fraction": 0.3642,
+    "hb_g_dl": 12.0,
+    "av_content_diff_ml_dl": 5.0,
+    "manual_interval_min": 5.0
+  },
+  "timeseries": [
+    {
+      "t": 0,
+      "spo2_ai": 90.0,
+      "spo2_manual": 90.0,
+      "fio2_ai": 66.0,
+      "fio2_manual": 66.0,
+      "flow_ai": 48.0,
+      "flow_manual": 48.0
+    },
+    {
+      "t": 5,
+      "spo2_ai": 90.5,
+      "spo2_manual": 90.6,
+      "fio2_ai": 72.1,
+      "fio2_manual": 71.0,
+      "flow_ai": 53.1,
+      "flow_manual": 53.0
+    },
+    {
+      "t": 10,
+      "spo2_ai": 91.1,
+      "spo2_manual": 91.2,
+      "fio2_ai": 76.8,
+      "fio2_manual": 76.0,
+      "flow_ai": 57.9,
+      "flow_manual": 58.0
+    },
+    {
+      "t": 15,
+      "spo2_ai": 91.6,
+      "spo2_manual": 91.9,
+      "fio2_ai": 80.0,
+      "fio2_manual": 81.0,
+      "flow_ai": 60.0,
+      "flow_manual": 60.0
+    },
+    {
+      "t": 20,
+      "spo2_ai": 92.0,
+      "spo2_manual": 92.5,
+      "fio2_ai": 82.4,
+      "fio2_manual": 86.0,
+      "flow_ai": 60.0,
+      "flow_manual": 60.0
+    },
+    {
+      "t": 30,
+      "spo2_ai": 92.5,
+      "spo2_manual": 92.7,
+      "fio2_ai": 85.5,
+      "fio2_manual": 86.0,
+      "flow_ai": 60.0,
+      "flow_manual": 60.0
+    },
+    {
+      "t": 45,
+      "spo2_ai": 92.9,
+      "spo2_manual": 92.7,
+      "fio2_ai": 88.3,
+      "fio2_manual": 86.0,
+      "flow_ai": 60.0,
+      "flow_manual": 60.0
+    }
+  ],
+  "ai": {
+    "time_to_spo2_92_min": 20.0,
+    "time_to_spo2_97_min": null,
+    "fio2_peak_pct": 88.3,
+    "fio2_overshoot_above_65_pct": 23.3,
+    "settling_time_min": 20.0,
+    "time_in_target_92_96_pct": 55.7,
+    "final_spo2": 92.9,
+    "final_fio2": 88.3,
+    "final_flow": 60.0
+  },
+  "manual": {
+    "time_to_spo2_92_min": 15.7,
+    "time_to_spo2_97_min": null,
+    "fio2_peak_pct": 86.0,
+    "fio2_overshoot_above_65_pct": 21.0,
+    "settling_time_min": 15.7,
+    "time_in_target_92_96_pct": 65.3,
+    "final_spo2": 92.7,
+    "final_fio2": 86.0,
+    "final_flow": 60.0
+  }
+}

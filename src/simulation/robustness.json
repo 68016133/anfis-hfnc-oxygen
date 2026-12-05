@@ -1,0 +1,179 @@
+{
+  "n_patients": 200,
+  "seed": 42,
+  "duration_min": 120.0,
+  "band": [
+    92.0,
+    96.0
+  ],
+  "settings": {
+    "noise_sd_points": 1.5,
+    "artefact_every_min": 20.0,
+    "artefact_len_min": 0.5,
+    "dropout_len_min": 5.0,
+    "deterioration_at_min": 60.0,
+    "deterioration_shunt_step": 0.1
+  },
+  "results": {
+    "clean": {
+      "ANFIS": {
+        "in_band": [
+          66.9,
+          58.9,
+          72.7
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 27.6,
+        "tv_fio2": 45.4
+      },
+      "manual 5min": {
+        "in_band": [
+          73.2,
+          68.7,
+          77.1
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 22.8,
+        "tv_fio2": 35.0
+      },
+      "manual 30min": {
+        "in_band": [
+          7.1,
+          0.0,
+          19.8
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 91.4,
+        "tv_fio2": 20.0
+      }
+    },
+    "noise": {
+      "ANFIS": {
+        "in_band": [
+          65.3,
+          56.6,
+          70.8
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 29.5,
+        "tv_fio2": 56.3
+      },
+      "manual 5min": {
+        "in_band": [
+          68.4,
+          58.8,
+          76.6
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 27.9,
+        "tv_fio2": 52.5
+      },
+      "manual 30min": {
+        "in_band": [
+          7.6,
+          0.0,
+          16.0
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 90.9,
+        "tv_fio2": 20.0
+      }
+    },
+    "artefact": {
+      "ANFIS": {
+        "in_band": [
+          61.4,
+          39.0,
+          66.3
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 33.5,
+        "tv_fio2": 62.6
+      },
+      "manual 5min": {
+        "in_band": [
+          35.5,
+          26.3,
+          42.6
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 61.7,
+        "tv_fio2": 95.0
+      },
+      "manual 30min": {
+        "in_band": [
+          5.5,
+          0.0,
+          13.5
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 93.9,
+        "tv_fio2": 20.0
+      }
+    },
+    "dropout": {
+      "ANFIS": {
+        "in_band": [
+          66.9,
+          58.1,
+          72.5
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 27.9,
+        "tv_fio2": 45.4
+      },
+      "manual 5min": {
+        "in_band": [
+          73.0,
+          68.3,
+          76.9
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 22.8,
+        "tv_fio2": 35.0
+      },
+      "manual 30min": {
+        "in_band": [
+          7.1,
+          0.0,
+          19.8
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 91.4,
+        "tv_fio2": 20.0
+      }
+    },
+    "deterioration": {
+      "ANFIS": {
+        "in_band": [
+          58.5,
+          51.2,
+          63.8
+        ],
+        "hypoxaemia": 10.8,
+        "hyperoxaemia": 27.5,
+        "tv_fio2": 59.0
+      },
+      "manual 5min": {
+        "in_band": [
+          63.7,
+          56.4,
+          70.2
+        ],
+        "hypoxaemia": 8.3,
+        "hyperoxaemia": 26.2,
+        "tv_fio2": 50.0
+      },
+      "manual 30min": {
+        "in_band": [
+          28.4,
+          9.0,
+          46.4
+        ],
+        "hypoxaemia": 0.0,
+        "hyperoxaemia": 69.3,
+        "tv_fio2": 15.0
+      }
+    }
+  }
+}

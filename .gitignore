@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.venv/
+
+# MIMIC-IV data and anything derived from it at row level (PhysioNet DUA: do not redistribute)
+mimiciv/
+mimic-iv-clinical-database-demo-2.2/
+src/revision/mimic/*.csv*
+*chartevents*.csv*
+
+# regenerated paper tables
+paper_tables/output/
+
+# smoke-test outputs
+*_quick.json
+*_quick.pt
+*.log

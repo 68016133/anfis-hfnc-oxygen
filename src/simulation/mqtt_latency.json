@@ -1,0 +1,37 @@
+{
+  "n_messages": 200,
+  "warmup": 20,
+  "qos": 1,
+  "results": [
+    {
+      "broker": "127.0.0.1:1883",
+      "label": "local broker",
+      "messages": 200,
+      "lost": 0,
+      "roundtrip_ms": {
+        "median": 2.0,
+        "p95": 3.9,
+        "max": 13.8
+      },
+      "inference_us": {
+        "median": 1084.1,
+        "p95": 2138.0
+      }
+    },
+    {
+      "broker": "broker.hivemq.com:1883",
+      "label": "public cloud broker",
+      "messages": 200,
+      "lost": 0,
+      "roundtrip_ms": {
+        "median": 443.3,
+        "p95": 589.8,
+        "max": 1749.8
+      },
+      "inference_us": {
+        "median": 1522.4,
+        "p95": 2555.0
+      }
+    }
+  ]
+}

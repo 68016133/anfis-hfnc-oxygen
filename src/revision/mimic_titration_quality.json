@@ -1,0 +1,582 @@
+{
+  "all": {
+    "patients": 3629,
+    "hours": 132717,
+    "in_92_96": {
+      "median": 50.66666666666667,
+      "iqr": [
+        30.952380952380953,
+        68.42105263157895
+      ],
+      "pooled": 53.15144254315574
+    },
+    "below_88": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        2.272727272727273
+      ],
+      "pooled": 3.585825478273318
+    },
+    "below_90": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        8.108108108108109
+      ],
+      "pooled": 8.148164892214261
+    },
+    "above_96": {
+      "median": 27.27272727272727,
+      "iqr": [
+        8.130081300813007,
+        55.55555555555556
+      ],
+      "pooled": 28.104161486471213
+    },
+    "above_98": {
+      "median": 5.263157894736842,
+      "iqr": [
+        0.0,
+        23.076923076923077
+      ],
+      "pooled": 12.021820866957512
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 16.666666666666664,
+      "iqr": [
+        0.0,
+        37.5
+      ],
+      "pooled": 21.339391336452753
+    },
+    "fio2_changes_per_24h": 2.6666666666666665,
+    "flow_changes_per_24h": 0.8888888888888888,
+    "desaturation_response": {
+      "events": 7413,
+      "acted_within_1h_pct": 8.943747470659652,
+      "acted_within_2h_pct": 15.513287467961689,
+      "not_acted_within_4h_pct": 74.18049372723594,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 1585,
+      "acted_within_1h_pct": 13.627760252365931,
+      "acted_within_2h_pct": 19.936908517350158,
+      "not_acted_within_4h_pct": 69.58990536277602,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 527,
+      "acted_within_1h_pct": 8.72865275142315,
+      "acted_within_2h_pct": 14.421252371916509,
+      "not_acted_within_4h_pct": 77.98861480075901,
+      "median_h_if_acted": 2.0
+    },
+    "delayed_weaning": {
+      "events": 13374,
+      "acted_within_1h_pct": 13.122476446837148,
+      "acted_within_2h_pct": 23.426050545835203,
+      "not_acted_within_6h_pct": 54.007776282338874,
+      "median_h_if_acted": 2.0
+    },
+    "unexplained_breakdown": {
+      "sustained_below_88_unexplained_pct_of_events": 17,
+      "sustained_below_90_unexplained_pct_of_events": 24,
+      "delayed_wean_unexplained_pct_of_events": 36.2,
+      "delayed_wean_persistent_unexplained_pct": 32.3
+    }
+  },
+  "pneumonia": {
+    "patients": 1662,
+    "hours": 71528,
+    "in_92_96": {
+      "median": 53.84615384615385,
+      "iqr": [
+        35.64732142857143,
+        66.93833056478405
+      ],
+      "pooled": 54.02639525780114
+    },
+    "below_88": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        3.0888183980967487
+      ],
+      "pooled": 3.6559109719270775
+    },
+    "below_90": {
+      "median": 2.1739130434782608,
+      "iqr": [
+        0.0,
+        9.449013157894738
+      ],
+      "pooled": 8.535119114193042
+    },
+    "above_96": {
+      "median": 25.0,
+      "iqr": [
+        7.4074074074074066,
+        49.0141369047619
+      ],
+      "pooled": 26.15619058270887
+    },
+    "above_98": {
+      "median": 4.613665389527458,
+      "iqr": [
+        0.0,
+        19.087747458533975
+      ],
+      "pooled": 10.769209260709093
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 16.666666666666664,
+      "iqr": [
+        2.4040144707667173,
+        34.69387755102041
+      ],
+      "pooled": 20.888323453752378
+    },
+    "fio2_changes_per_24h": 2.8155382907880133,
+    "flow_changes_per_24h": 1.0176805513934672,
+    "desaturation_response": {
+      "events": 4258,
+      "acted_within_1h_pct": 9.112259276655706,
+      "acted_within_2h_pct": 16.063879755753874,
+      "not_acted_within_4h_pct": 73.48520432127759,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 888,
+      "acted_within_1h_pct": 13.4009009009009,
+      "acted_within_2h_pct": 20.15765765765766,
+      "not_acted_within_4h_pct": 69.7072072072072,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 278,
+      "acted_within_1h_pct": 8.992805755395683,
+      "acted_within_2h_pct": 15.107913669064748,
+      "not_acted_within_4h_pct": 78.05755395683454,
+      "median_h_if_acted": 2.0
+    },
+    "delayed_weaning": {
+      "events": 7324,
+      "acted_within_1h_pct": 12.94374658656472,
+      "acted_within_2h_pct": 22.87001638448935,
+      "not_acted_within_6h_pct": 54.69688694702348,
+      "median_h_if_acted": 2.0
+    }
+  },
+  "covid19": {
+    "patients": 366,
+    "hours": 21798,
+    "in_92_96": {
+      "median": 57.14285714285714,
+      "iqr": [
+        42.92717086834734,
+        69.98482165443967
+      ],
+      "pooled": 57.45939994494908
+    },
+    "below_88": {
+      "median": 0.2590673575129534,
+      "iqr": [
+        0.0,
+        3.954198473282443
+      ],
+      "pooled": 3.096614368290669
+    },
+    "below_90": {
+      "median": 4.166666666666666,
+      "iqr": [
+        0.0,
+        10.911661154379601
+      ],
+      "pooled": 7.486925406000551
+    },
+    "above_96": {
+      "median": 18.697033898305087,
+      "iqr": [
+        6.272007042253521,
+        36.01190476190476
+      ],
+      "pooled": 23.20396366639141
+    },
+    "above_98": {
+      "median": 3.760248798416737,
+      "iqr": [
+        0.0,
+        12.375
+      ],
+      "pooled": 9.271492797504358
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 15.03189792663477,
+      "iqr": [
+        5.021186440677966,
+        30.995639534883722
+      ],
+      "pooled": 20.60280759702725
+    },
+    "fio2_changes_per_24h": 3.1304347826086953,
+    "flow_changes_per_24h": 1.1162790697674418,
+    "desaturation_response": {
+      "events": 1244,
+      "acted_within_1h_pct": 8.118971061093246,
+      "acted_within_2h_pct": 15.755627009646304,
+      "not_acted_within_4h_pct": 74.27652733118971,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 201,
+      "acted_within_1h_pct": 15.422885572139302,
+      "acted_within_2h_pct": 22.388059701492537,
+      "not_acted_within_4h_pct": 67.66169154228857,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 59,
+      "acted_within_1h_pct": 10.16949152542373,
+      "acted_within_2h_pct": 16.94915254237288,
+      "not_acted_within_4h_pct": 77.96610169491525,
+      "median_h_if_acted": 2.0
+    },
+    "delayed_weaning": {
+      "events": 2300,
+      "acted_within_1h_pct": 12.391304347826088,
+      "acted_within_2h_pct": 22.52173913043478,
+      "not_acted_within_6h_pct": 55.00000000000001,
+      "median_h_if_acted": 2.0
+    }
+  },
+  "copd": {
+    "patients": 779,
+    "hours": 27393,
+    "in_92_96": {
+      "median": 50.71428571428571,
+      "iqr": [
+        33.33333333333333,
+        66.66666666666666
+      ],
+      "pooled": 50.33767750885263
+    },
+    "below_88": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        4.059547352230279
+      ],
+      "pooled": 5.300624247070419
+    },
+    "below_90": {
+      "median": 2.4193548387096775,
+      "iqr": [
+        0.0,
+        13.057377049180328
+      ],
+      "pooled": 12.072427262439309
+    },
+    "above_96": {
+      "median": 20.0,
+      "iqr": [
+        4.706533776301218,
+        48.07034684904739
+      ],
+      "pooled": 24.374840287664732
+    },
+    "above_98": {
+      "median": 2.631578947368421,
+      "iqr": [
+        0.0,
+        17.595459236326107
+      ],
+      "pooled": 10.553791114518308
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 11.11111111111111,
+      "iqr": [
+        0.0,
+        30.0
+      ],
+      "pooled": 18.07030993319461
+    },
+    "fio2_changes_per_24h": 2.571428571428571,
+    "flow_changes_per_24h": 0.935064935064935,
+    "desaturation_response": {
+      "events": 2040,
+      "acted_within_1h_pct": 9.362745098039216,
+      "acted_within_2h_pct": 15.147058823529411,
+      "not_acted_within_4h_pct": 75.1470588235294,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 533,
+      "acted_within_1h_pct": 14.634146341463413,
+      "acted_within_2h_pct": 19.69981238273921,
+      "not_acted_within_4h_pct": 69.7936210131332,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 204,
+      "acted_within_1h_pct": 11.27450980392157,
+      "acted_within_2h_pct": 15.686274509803921,
+      "not_acted_within_4h_pct": 74.01960784313727,
+      "median_h_if_acted": 2.0
+    },
+    "delayed_weaning": {
+      "events": 2375,
+      "acted_within_1h_pct": 12.926315789473684,
+      "acted_within_2h_pct": 21.557894736842105,
+      "not_acted_within_6h_pct": 55.32631578947368,
+      "median_h_if_acted": 3.0
+    }
+  },
+  "heart_failure": {
+    "patients": 1392,
+    "hours": 53527,
+    "in_92_96": {
+      "median": 50.0,
+      "iqr": [
+        30.19190112213368,
+        66.66666666666666
+      ],
+      "pooled": 50.38765482840436
+    },
+    "below_88": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        2.631578947368421
+      ],
+      "pooled": 4.2483232761036485
+    },
+    "below_90": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        9.090909090909092
+      ],
+      "pooled": 9.679227305845647
+    },
+    "above_96": {
+      "median": 26.77789012470509,
+      "iqr": [
+        6.976744186046512,
+        56.57518582046883
+      ],
+      "pooled": 28.157752162460064
+    },
+    "above_98": {
+      "median": 5.555555555555555,
+      "iqr": [
+        0.0,
+        25.0
+      ],
+      "pooled": 12.80475274160704
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 15.345368916797488,
+      "iqr": [
+        0.0,
+        35.41666666666667
+      ],
+      "pooled": 20.19915182991761
+    },
+    "fio2_changes_per_24h": 2.4766734279918863,
+    "flow_changes_per_24h": 0.8,
+    "desaturation_response": {
+      "events": 3365,
+      "acted_within_1h_pct": 8.647845468053491,
+      "acted_within_2h_pct": 14.502228826151562,
+      "not_acted_within_4h_pct": 74.73997028231798,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 836,
+      "acted_within_1h_pct": 12.799043062200957,
+      "acted_within_2h_pct": 19.258373205741627,
+      "not_acted_within_4h_pct": 69.13875598086125,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 297,
+      "acted_within_1h_pct": 8.080808080808081,
+      "acted_within_2h_pct": 13.131313131313133,
+      "not_acted_within_4h_pct": 77.77777777777779,
+      "median_h_if_acted": 2.0
+    },
+    "delayed_weaning": {
+      "events": 5028,
+      "acted_within_1h_pct": 12.76849642004773,
+      "acted_within_2h_pct": 22.354813046937153,
+      "not_acted_within_6h_pct": 55.09148766905329,
+      "median_h_if_acted": 3.0
+    }
+  },
+  "sepsis": {
+    "patients": 1212,
+    "hours": 40496,
+    "in_92_96": {
+      "median": 50.0,
+      "iqr": [
+        28.52316602316602,
+        66.66666666666666
+      ],
+      "pooled": 51.57793362307388
+    },
+    "below_88": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        2.4465522433002107
+      ],
+      "pooled": 3.190438561833268
+    },
+    "below_90": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        8.702947184126057
+      ],
+      "pooled": 7.343935203476887
+    },
+    "above_96": {
+      "median": 28.538050734312414,
+      "iqr": [
+        9.068181818181818,
+        59.09090909090909
+      ],
+      "pooled": 31.24753062030818
+    },
+    "above_98": {
+      "median": 5.88235294117647,
+      "iqr": [
+        0.0,
+        25.03654970760234
+      ],
+      "pooled": 14.369320426708812
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 17.9029304029304,
+      "iqr": [
+        0.0,
+        39.4291754756871
+      ],
+      "pooled": 23.681351244567363
+    },
+    "fio2_changes_per_24h": 2.6666666666666665,
+    "flow_changes_per_24h": 0.8275862068965517,
+    "desaturation_response": {
+      "events": 2161,
+      "acted_within_1h_pct": 9.023600185099491,
+      "acted_within_2h_pct": 15.455807496529383,
+      "not_acted_within_4h_pct": 74.50254511800092,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 416,
+      "acted_within_1h_pct": 14.663461538461538,
+      "acted_within_2h_pct": 20.192307692307693,
+      "not_acted_within_4h_pct": 68.99038461538461,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 122,
+      "acted_within_1h_pct": 11.475409836065573,
+      "acted_within_2h_pct": 16.39344262295082,
+      "not_acted_within_4h_pct": 77.04918032786885,
+      "median_h_if_acted": 1.5
+    },
+    "delayed_weaning": {
+      "events": 4382,
+      "acted_within_1h_pct": 12.665449566408032,
+      "acted_within_2h_pct": 22.61524418073939,
+      "not_acted_within_6h_pct": 54.83797352806937,
+      "median_h_if_acted": 2.0
+    }
+  },
+  "ards": {
+    "patients": 259,
+    "hours": 13452,
+    "in_92_96": {
+      "median": 56.730769230769226,
+      "iqr": [
+        42.70516717325228,
+        67.3076923076923
+      ],
+      "pooled": 57.61968480523342
+    },
+    "below_88": {
+      "median": 0.0,
+      "iqr": [
+        0.0,
+        3.9607843137254903
+      ],
+      "pooled": 3.1222123104371096
+    },
+    "below_90": {
+      "median": 4.25531914893617,
+      "iqr": [
+        0.0,
+        12.5
+      ],
+      "pooled": 8.035979779958371
+    },
+    "above_96": {
+      "median": 16.666666666666664,
+      "iqr": [
+        3.8838612368024132,
+        36.96784420289855
+      ],
+      "pooled": 21.36485280999108
+    },
+    "above_98": {
+      "median": 1.7751479289940828,
+      "iqr": [
+        0.0,
+        12.5
+      ],
+      "pooled": 8.407671721677074
+    },
+    "hyperoxic_on_high_fio2": {
+      "median": 15.217391304347828,
+      "iqr": [
+        1.8236074270557028,
+        34.13327120223672
+      ],
+      "pooled": 19.5807314897413
+    },
+    "fio2_changes_per_24h": 2.88,
+    "flow_changes_per_24h": 1.0588235294117647,
+    "desaturation_response": {
+      "events": 827,
+      "acted_within_1h_pct": 9.068923821039904,
+      "acted_within_2h_pct": 15.598548972188633,
+      "not_acted_within_4h_pct": 73.39782345828296,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_desaturation_response": {
+      "events": 139,
+      "acted_within_1h_pct": 15.107913669064748,
+      "acted_within_2h_pct": 20.863309352517987,
+      "not_acted_within_4h_pct": 68.34532374100719,
+      "median_h_if_acted": 2.0
+    },
+    "sustained_below_88_response": {
+      "events": 36,
+      "acted_within_1h_pct": 11.11111111111111,
+      "acted_within_2h_pct": 25.0,
+      "not_acted_within_4h_pct": 69.44444444444444,
+      "median_h_if_acted": 2.0
+    },
+    "delayed_weaning": {
+      "events": 1471,
+      "acted_within_1h_pct": 11.624745071380014,
+      "acted_within_2h_pct": 21.957851801495583,
+      "not_acted_within_6h_pct": 57.44391570360299,
+      "median_h_if_acted": 2.0
+    }
+  }
+}
