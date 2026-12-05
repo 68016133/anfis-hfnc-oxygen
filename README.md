@@ -2,7 +2,7 @@
 
 Code, trained models, synthetic data and result files for:
 
-> **AIoT-Based ANFIS Framework for Closed-Loop Oxygen Titration in High-Flow Nasal Cannula Therapy**
+> **AIoT-Based ANFIS Framework for Oxygen Flow Rate and FiO₂ Estimation in High-Flow Oxygen Therapy**
 > Poom Konghuayrob, Suriyan Srimat, Somyot Kaitwanidvilai
 > School of Engineering, King Mongkut's Institute of Technology Ladkrabang
 > IEEE Open Journal of Engineering in Medicine and Biology (OJEMB-00161-2026)
