@@ -2,7 +2,7 @@
 
 Code, trained models, synthetic data and result files for:
 
-> **AIoT-Based ANFIS Framework for Oxygen Flow Rate and FiO₂ Estimation in High-Flow Oxygen Therapy**
+> **AIoT-Based ANFIS Framework for Closed-Loop Oxygen Titration in High-Flow Nasal Cannula Therapy**
 > Poom Konghuayrob, Suriyan Srimat, Somyot Kaitwanidvilai
 > School of Engineering, King Mongkut's Institute of Technology Ladkrabang
 > IEEE Open Journal of Engineering in Medicine and Biology (OJEMB-00161-2026)
@@ -63,7 +63,7 @@ docs/                          Supplementary Materials and Extended Data (PDF)
 | Table V, real-data estimation; Suppl. S6 | `revision/real_estimation.py` | `revision/real_estimation.json` |
 | Table VI, closed loop on the unseen test cohort | `revision/final_closed_loop.py` | `revision/final_closed_loop.json` |
 | PI tuning, target-band sweep (Section III-D, Suppl. Table S8) | `revision/control_experiments.py` | `revision/control_experiments.json` |
-| Real titration quality (Section III-C, Suppl. Table S6) | `revision/mimic_titration_quality.py` | `revision/mimic_titration_quality.json` |
+| Real titration quality incl. non-response breakdown (Section III-C, Suppl. S6, Table S6) | `revision/mimic_titration_quality.py` | `revision/mimic_titration_quality.json` |
 | Flow and shunt in real data (Suppl. Table S7) | `revision/mimic_shunt_dynamics.py` | `revision/mimic_shunt_dynamics.json` |
 | Recruitment sensitivity (Suppl. Table S2) | `sensitivity_recruitment.py` | `simulation/sensitivity_recruitment.json` |
 | Controller ablation (Suppl. Table S3) | `ablation.py`, `check_variant_d.py` | `ablation/` |

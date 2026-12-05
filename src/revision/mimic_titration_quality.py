@@ -12,8 +12,13 @@ are upper bounds on the true response time by up to one charting interval.
   * delayed weaning: from the first hour SpO2 > 96 % with FiO2 >= 50 %, hours
     until FiO2 is lowered (censored at 6 h)
   * by diagnosis group
+  * breakdown of non-response (all patients): an episode is "explained" if, at
+    its first hour, support was already at the ceiling (FiO2 >= 90 % or flow
+    >= 60 L/min; escalation only) or the HFNC episode ended within the horizon
+    (t_end - t_start <= horizon); the rest are "unexplained". Persistent
+    hyperoxia = a hyperoxic run whose next charted hour still has SpO2 > 96 %.
 
-    python revision/mimic_titration_quality.py
+    anfis_pytorch/venv/bin/python revision/mimic_titration_quality.py
 """
 import json
 import pathlib
@@ -86,9 +91,45 @@ def summarise(df):
     return out
 
 
+def breakdown(df, start, act, horizon, ceiling=None, persist=None):
+    """Non-response split into at-ceiling / left HFNC (may overlap) / unexplained."""
+    rows = []
+    for _, e in df.groupby(key, sort=False):
+        sc = start(e).to_numpy(); ac = act(e).to_numpy()
+        ce = ceiling(e).to_numpy() if ceiling is not None else np.zeros(len(e), bool)
+        t = ((e.hour - e.hour.iloc[0]).dt.total_seconds() / 3600).to_numpy()
+        sp = e.spo2.to_numpy()
+        prev = np.r_[False, sc[:-1]]
+        for i in np.where(sc & ~prev)[0]:
+            if persist is not None and not (i + 1 < len(e) and persist(sp[i + 1])):
+                continue
+            acted = bool((ac[i + 1:] & (t[i + 1:] - t[i] <= horizon)).any())
+            rows.append((acted, bool(ce[i]), bool(t[-1] - t[i] <= horizon)))
+    a = np.array(rows, dtype=bool).reshape(-1, 3)
+    n = len(a); na = ~a[:, 0]; k = int(na.sum())
+    un = na & ~a[:, 1] & ~a[:, 2]
+    return {"events": n, "not_acted": k,
+            "at_ceiling_pct_of_not_acted": float(100 * (na & a[:, 1]).sum() / k) if k else None,
+            "left_hfnc_pct_of_not_acted": float(100 * (na & a[:, 2]).sum() / k) if k else None,
+            "unexplained": int(un.sum()),
+            "unexplained_pct_of_events": float(100 * un.sum() / n) if n else None}
+
+
+ESC = lambda e: (e.dF >= 5) | (e.dQ >= 5)
+CEIL = lambda e: (e.fio2 >= 90) | (e.flow >= 60)
+HYPER = lambda e: (e.spo2 > 96) & (e.fio2 >= 50)
+WEAN = lambda e: e.dF <= -5
+
+
 res = {"all": summarise(h)}
 for grp in GROUPS:
     res[grp] = summarise(h[h[grp] == 1])
+res["all"]["nonresponse_breakdown"] = {
+    "sustained_below_88": breakdown(h, lambda e: (e.spo2 < 88) & (e.spo2.shift(-1) < 88), ESC, 4, CEIL),
+    "sustained_below_90": breakdown(h, lambda e: (e.spo2 < 90) & (e.spo2.shift(-1) < 90), ESC, 4, CEIL),
+    "hyperoxic_on_high_fio2": breakdown(h, HYPER, WEAN, 6),
+    "persistent_hyperoxic": breakdown(h, HYPER, WEAN, 6, persist=lambda s: s > 96),
+}
 (HERE / "mimic_titration_quality.json").write_text(json.dumps(res, indent=2))
 
 a = res["all"]
@@ -100,6 +141,8 @@ print("  desaturation <90 % ->", a["desaturation_response"])
 print("  SpO2>96 on FiO2>=50 ->", a["delayed_weaning"])
 print("  sustained <90 (2 h) ->", a["sustained_desaturation_response"])
 print("  sustained <88 (2 h) ->", a["sustained_below_88_response"])
+for k, v in res["all"]["nonresponse_breakdown"].items():
+    print(f"  non-response {k}:", v)
 print("\nby group: in-band median / <88 median / no escalation within 4h after desat / no wean within 6h")
 for grp in GROUPS:
     v = res[grp]

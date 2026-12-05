@@ -80,11 +80,39 @@
       "not_acted_within_6h_pct": 54.007776282338874,
       "median_h_if_acted": 2.0
     },
-    "unexplained_breakdown": {
-      "sustained_below_88_unexplained_pct_of_events": 17,
-      "sustained_below_90_unexplained_pct_of_events": 24,
-      "delayed_wean_unexplained_pct_of_events": 36.2,
-      "delayed_wean_persistent_unexplained_pct": 32.3
+    "nonresponse_breakdown": {
+      "sustained_below_88": {
+        "events": 527,
+        "not_acted": 411,
+        "at_ceiling_pct_of_not_acted": 63.990267639902676,
+        "left_hfnc_pct_of_not_acted": 36.009732360097324,
+        "unexplained": 92,
+        "unexplained_pct_of_events": 17.4573055028463
+      },
+      "sustained_below_90": {
+        "events": 1585,
+        "not_acted": 1103,
+        "at_ceiling_pct_of_not_acted": 53.218495013599274,
+        "left_hfnc_pct_of_not_acted": 25.203989120580236,
+        "unexplained": 396,
+        "unexplained_pct_of_events": 24.98422712933754
+      },
+      "hyperoxic_on_high_fio2": {
+        "events": 13374,
+        "not_acted": 7223,
+        "at_ceiling_pct_of_not_acted": 0.0,
+        "left_hfnc_pct_of_not_acted": 33.01952097466427,
+        "unexplained": 4838,
+        "unexplained_pct_of_events": 36.174667264842235
+      },
+      "persistent_hyperoxic": {
+        "events": 5935,
+        "not_acted": 2751,
+        "at_ceiling_pct_of_not_acted": 0.0,
+        "left_hfnc_pct_of_not_acted": 30.352599054889133,
+        "unexplained": 1916,
+        "unexplained_pct_of_events": 32.28306655433867
+      }
     }
   },
   "pneumonia": {
