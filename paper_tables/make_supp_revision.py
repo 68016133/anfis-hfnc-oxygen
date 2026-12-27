@@ -87,7 +87,7 @@ for sc in ("clean", "noise", "artefact", "dropout", "deterioration"):
                   f"{f1(v['hypoxaemia'])} & {f1(v['tv_fio2'])} \\\\")
     r7.append("\\addlinespace")
 w("s7_pi.tex", r"""\begin{table}[h]
-\caption{Robustness including the PI controller (recruitment-on simulator, 200 patients; PI tuned for time in band on a separate cohort, $k_{p}$ = 2.0, no filter). Median [IQR] time in 92--96\%, median time below 92\% and FiO$_2$ total variation.}
+\caption{Robustness including the integral controller (recruitment-on simulator, 200 patients; tuned for time in band on a separate cohort, $k_{i}$ = 2.0, no filter). Median [IQR] time in 92--96\%, median time below 92\% and FiO$_2$ total variation.}
 \centering\footnotesize
 \begin{tabular}{@{}llrrr@{}}
 \toprule
@@ -105,13 +105,13 @@ for v, a in zip(g2["verdicts"], g2["anfis"]):
               f"{f1(n['anfis']['in_band'])} & {f1(n['anfis']['tv'])} & {f1(n['best_pi']['in_band'])} & {f1(n['best_pi']['tv'])} & "
               f"{'yes' if n['passes_with_E'] else 'no'} \\\\")
 w("s8_gate_v2.tex", r"""\begin{table*}[h]
-\caption{Rule-constrained closed-loop optimisation of ANFIS (gate v2), validation cohort (200 patients, noisy \SpOt). For each stability weight $\lambda$: time in band and command variation (TV, FiO$_2$ + flow) of the optimised ANFIS; the best PI/split-range configuration whose TV does not exceed it; the lowest pass rate of the four clinical-rule checks; and the same comparison with recruitment off. Pass requires the pre-specified criteria in both simulators.}
+\caption{Rule-constrained closed-loop optimisation of ANFIS (gate v2), validation cohort (200 patients, noisy \SpOt). For each stability weight $\lambda$: time in band and command variation (TV, FiO$_2$ + flow) of the optimised ANFIS; the best conventional (integral or split-range) configuration whose TV does not exceed it; the lowest pass rate of the four clinical-rule checks; and the same comparison with recruitment off. Pass requires the pre-specified criteria in both simulators.}
 \centering\footnotesize
 \begin{tabular}{@{}rrrrrrrrrc@{}}
 \toprule
  & \multicolumn{4}{c}{Recruitment on} & \multicolumn{4}{c}{Recruitment off} & \\
 \cmidrule(lr){2-5}\cmidrule(lr){6-9}
-$\lambda$ & ANFIS in band & TV & best PI in band & rules ok (\%) & ANFIS in band & TV & best PI in band & PI TV & Pass \\
+$\lambda$ & ANFIS in band & TV & best conv.\ in band & rules ok (\%) & ANFIS in band & TV & best conv.\ in band & conv.\ TV & Pass \\
 \midrule
 """ + "\n".join(r8) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
 
@@ -123,7 +123,7 @@ for sim, lab in (("primary_norecruit", "Recruitment off"), ("secondary_recruit",
         r8s.append(f"{lab if sc == 'clean' else ''} & {sc} & " + " & ".join(
             f"{f1(r[a]['in_band'])} / {f1(r[a]['tv'])}" for a in ("S0", "S1", "S2")) + " \\\\")
 w("s8_gate_s.tex", r"""\begin{table}[h]
-\caption{Gate S: PI on raw readings (S0), on a 5-sample median (S1) and on ANFIS-supervised readings (S2); median time in band (\%) / command TV, validation cohort.}
+\caption{Gate S: integral controller on raw readings (S0), on a 5-sample median (S1) and on ANFIS-supervised readings (S2); median time in band (\%) / command TV, validation cohort.}
 \centering\footnotesize
 \begin{tabular}{@{}llrrr@{}}
 \toprule
@@ -185,6 +185,6 @@ w("s10_bands.tex", r"""\begin{table*}[h]
 \centering\footnotesize
 \begin{tabular}{@{}lrrrrrrr@{}}
 \toprule
-Band (\%) & ANFIS & Manual 5 min & Manual 15 min & PI & ANFIS $<$88\% & ANFIS $>$98\% & ANFIS mean \FiOt{} \\
+Band (\%) & ANFIS & Manual 5 min & Manual 15 min & Integral & ANFIS $<$88\% & ANFIS $>$98\% & ANFIS mean \FiOt{} \\
 \midrule
 """ + "\n".join(r10) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")

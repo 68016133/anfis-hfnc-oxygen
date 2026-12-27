@@ -1,0 +1,67 @@
+===== off noise 0.0
+ANFIS                        mean 75.188 med 88.12 <90mean 11.863 TVF med 21.89 TVQ med 17.95 TV med 38.94 W/L/T 0/0/200 meandiff 0.000
+I k=0.2 (tune 82.01)         mean 72.120 med 82.92 <90mean 12.783 TVF med 21.89 TVQ med 0.00 TV med 21.89 W/L/T 101/0/99 meandiff 3.068
+I k=0.3 (tune 87.36)         mean 75.622 med 88.06 <90mean 11.887 TVF med 22.08 TVQ med 0.00 TV med 22.08 W/L/T 44/53/103 meandiff -0.434
+I k=0.5 (tune 91.53)         mean 77.960 med 92.15 <90mean 11.581 TVF med 22.32 TVQ med 0.00 TV med 22.32 W/L/T 0/101/99 meandiff -2.772
+I k=0.75 (tune 93.19)        mean 78.453 med 93.75 <90mean 11.581 TVF med 23.49 TVQ med 0.00 TV med 23.49 W/L/T 0/101/99 meandiff -3.265
+I k=1.0 (tune 93.26)         mean 78.497 med 93.75 <90mean 11.581 TVF med 26.56 TVQ med 0.00 TV med 26.56 W/L/T 0/101/99 meandiff -3.308
+I k=1.5 (tune 93.26)         mean 78.498 med 93.75 <90mean 11.581 TVF med 31.75 TVQ med 0.00 TV med 31.75 W/L/T 0/101/99 meandiff -3.310
+I k=2.0 (tune 93.26)         mean 78.498 med 93.75 <90mean 11.581 TVF med 35.64 TVQ med 0.00 TV med 35.64 W/L/T 0/101/99 meandiff -3.310
+best incl Kp=0 (np.float64(93.26388888888889), 0, 1.0) best true PI (np.float64(93.26388888888889), 0.5, 1.0)
+true PI best                 mean 78.497 med 93.75 <90mean 11.581 TVF med 25.04 TVQ med 0.00 TV med 25.04 W/L/T 0/101/99 meandiff -3.308
+manual 5                     mean 75.580 med 90.90 <90mean 12.908 TVF med 15.00 TVQ med 7.93 TV med 25.14 W/L/T 27/73/100 meandiff -0.392
+manual 15                    mean 63.301 med 75.00 <90mean 18.333 TVF med 15.00 TVQ med 5.32 TV med 21.47 W/L/T 87/14/99 meandiff 11.887
+manual 30                    mean 51.590 med 53.40 <90mean 23.297 TVF med 12.50 TVQ med 5.32 TV med 20.00 W/L/T 87/14/99 meandiff 23.599
+manual 60                    mean 45.183 med 15.90 <90mean 26.675 TVF med 10.00 TVQ med 5.32 TV med 15.30 W/L/T 87/14/99 meandiff 30.005
+same sign vector 15=30: True 30=60: True ties both 100%: [(65, 34, 100), (65, 34, 99), (65, 34, 99), (65, 34, 99)]
+example patient 114 manual F first 3 change: [(1, 51.62926483154297, 56.62926483154297), (31, 56.62926483154297, 61.62926483154297), (61, 61.62926483154297, 66.62926483154297)]
+I k=1: max raw rate 13.066856384277344 patient 114 step 0 F before 51.62926483154297 share of steps beyond 2.2: 0.21440277993679047
+ANFIS max |rate| 3.4090869426727295 1.714717984199524
+===== off noise 1.5
+ANFIS                        mean 74.954 med 87.92 <90mean 11.927 TVF med 46.90 TVQ med 21.93 TV med 69.18 W/L/T 0/0/200 meandiff 0.000
+I k=0.2 (tune 81.39)         mean 72.011 med 83.12 <90mean 12.770 TVF med 22.94 TVQ med 0.00 TV med 22.94 W/L/T 99/2/99 meandiff 2.943
+I k=0.3 (tune 86.74)         mean 75.549 med 87.85 <90mean 11.885 TVF med 25.71 TVQ med 0.00 TV med 25.71 W/L/T 36/59/105 meandiff -0.595
+I k=0.5 (tune 91.32)         mean 77.909 med 91.67 <90mean 11.586 TVF med 33.98 TVQ med 0.00 TV med 33.98 W/L/T 0/101/99 meandiff -2.955
+I k=0.75 (tune 92.99)        mean 78.395 med 93.33 <90mean 11.581 TVF med 43.53 TVQ med 0.00 TV med 43.53 W/L/T 0/101/99 meandiff -3.441
+I k=1.0 (tune 93.12)         mean 78.463 med 93.75 <90mean 11.581 TVF med 52.15 TVQ med 0.00 TV med 52.15 W/L/T 0/101/99 meandiff -3.508
+I k=1.5 (tune 93.19)         mean 78.482 med 93.75 <90mean 11.581 TVF med 77.43 TVQ med 0.00 TV med 77.43 W/L/T 0/101/99 meandiff -3.528
+I k=2.0 (tune 93.26)         mean 78.485 med 93.75 <90mean 11.581 TVF med 101.30 TVQ med 0.00 TV med 101.30 W/L/T 1/101/98 meandiff -3.531
+best incl Kp=0 (np.float64(93.26388888888889), 0, 2.0) best true PI (np.float64(93.26388888888889), 0.5, 2.0)
+true PI best                 mean 78.488 med 93.75 <90mean 11.581 TVF med 124.09 TVQ med 0.00 TV med 124.09 W/L/T 0/101/99 meandiff -3.534
+manual 5                     mean 73.132 med 86.11 <90mean 12.954 TVF med 35.00 TVQ med 21.77 TV med 54.40 W/L/T 68/30/102 meandiff 1.822
+manual 15                    mean 56.263 med 71.60 <90mean 18.396 TVF med 20.00 TVQ med 11.89 TV med 34.56 W/L/T 94/6/100 meandiff 18.691
+manual 30                    mean 46.021 med 46.94 <90mean 23.297 TVF med 15.00 TVQ med 10.00 TV med 20.54 W/L/T 94/6/100 meandiff 28.933
+manual 60                    mean 40.592 med 0.00 <90mean 27.165 TVF med 10.00 TVQ med 5.00 TV med 11.25 W/L/T 94/6/100 meandiff 34.362
+same sign vector 15=30: True 30=60: True ties both 100%: [(65, 34, 102), (65, 34, 100), (65, 34, 100), (65, 34, 100)]
+===== on noise 0.0
+ANFIS                        mean 68.573 med 69.31 <90mean 1.862 TVF med 43.56 TVQ med 23.97 TV med 65.10 W/L/T 0/0/200 meandiff 0.000
+I k=0.2 (tune 56.39)         mean 56.504 med 55.49 <90mean 2.128 TVF med 47.18 TVQ med 0.00 TV med 47.18 W/L/T 151/47/2 meandiff 12.069
+I k=0.3 (tune 70.14)         mean 70.540 med 68.54 <90mean 1.960 TVF med 50.78 TVQ med 0.00 TV med 50.78 W/L/T 112/81/7 meandiff -1.967
+I k=0.5 (tune 81.53)         mean 82.609 med 81.11 <90mean 1.918 TVF med 52.54 TVQ med 0.00 TV med 52.54 W/L/T 10/173/17 meandiff -14.036
+I k=0.75 (tune 86.39)        mean 87.856 med 86.74 <90mean 1.918 TVF med 54.97 TVQ med 0.00 TV med 54.97 W/L/T 4/180/16 meandiff -19.283
+I k=1.0 (tune 88.26)         mean 89.592 med 88.54 <90mean 1.918 TVF med 57.81 TVQ med 0.00 TV med 57.81 W/L/T 2/182/16 meandiff -21.019
+I k=1.5 (tune 88.75)         mean 90.313 med 89.58 <90mean 1.918 TVF med 68.42 TVQ med 0.00 TV med 68.42 W/L/T 1/183/16 meandiff -21.740
+I k=2.0 (tune 89.31)         mean 90.416 med 90.07 <90mean 1.918 TVF med 75.09 TVQ med 0.00 TV med 75.09 W/L/T 1/183/16 meandiff -21.843
+best incl Kp=0 (np.float64(91.94444444444444), 5, 1.5) best true PI (np.float64(91.94444444444444), 5, 1.5)
+true PI best                 mean 92.997 med 93.61 <90mean 1.918 TVF med 52.85 TVQ med 0.00 TV med 52.85 W/L/T 0/184/16 meandiff -24.424
+manual 5                     mean 72.331 med 72.22 <90mean 1.997 TVF med 40.00 TVQ med 24.43 TV med 61.68 W/L/T 78/121/1 meandiff -3.758
+manual 15                    mean 27.068 med 24.65 <90mean 2.368 TVF med 35.00 TVQ med 22.25 TV med 54.53 W/L/T 196/4/0 meandiff 41.505
+manual 30                    mean 13.369 med 8.33 <90mean 2.480 TVF med 15.00 TVQ med 15.00 TV med 30.00 W/L/T 195/5/0 meandiff 55.203
+manual 60                    mean 12.691 med 8.33 <90mean 2.517 TVF med 10.00 TVQ med 10.00 TV med 20.00 W/L/T 196/4/0 meandiff 55.882
+same sign vector 15=30: False 30=60: False ties both 100%: [(0, 0, 1), (0, 0, 0), (0, 0, 0), (0, 0, 0)]
+===== on noise 1.5
+ANFIS                        mean 64.950 med 66.32 <90mean 1.882 TVF med 55.60 TVQ med 24.54 TV med 76.61 W/L/T 0/0/200 meandiff 0.000
+I k=0.2 (tune 55.21)         mean 55.781 med 54.44 <90mean 2.124 TVF med 48.01 TVQ med 0.00 TV med 48.01 W/L/T 145/51/4 meandiff 9.169
+I k=0.3 (tune 69.79)         mean 69.948 med 68.33 <90mean 1.963 TVF med 53.74 TVQ med 0.00 TV med 53.74 W/L/T 106/87/7 meandiff -4.998
+I k=0.5 (tune 81.39)         mean 82.380 med 80.69 <90mean 1.919 TVF med 61.64 TVQ med 0.00 TV med 61.64 W/L/T 4/182/14 meandiff -17.430
+I k=0.75 (tune 87.36)        mean 87.430 med 86.25 <90mean 1.918 TVF med 71.62 TVQ med 0.00 TV med 71.62 W/L/T 1/185/14 meandiff -22.480
+I k=1.0 (tune 88.33)         mean 89.142 med 88.19 <90mean 1.918 TVF med 83.41 TVQ med 0.00 TV med 83.41 W/L/T 1/185/14 meandiff -24.192
+I k=1.5 (tune 88.89)         mean 89.881 med 88.96 <90mean 1.918 TVF med 106.44 TVQ med 0.00 TV med 106.44 W/L/T 2/184/14 meandiff -24.931
+I k=2.0 (tune 88.89)         mean 90.130 med 89.31 <90mean 1.918 TVF med 128.98 TVQ med 0.00 TV med 128.98 W/L/T 1/185/14 meandiff -25.180
+best incl Kp=0 (np.float64(89.09722222222223), 1, 1.5) best true PI (np.float64(89.09722222222223), 1, 1.5)
+true PI best                 mean 90.185 med 88.75 <90mean 1.918 TVF med 156.33 TVQ med 0.00 TV med 156.33 W/L/T 1/185/14 meandiff -25.235
+manual 5                     mean 66.817 med 64.72 <90mean 1.997 TVF med 54.32 TVQ med 31.48 TV med 84.13 W/L/T 92/105/3 meandiff -1.867
+manual 15                    mean 18.405 med 11.46 <90mean 2.368 TVF med 30.00 TVQ med 22.65 TV med 51.47 W/L/T 195/5/0 meandiff 46.545
+manual 30                    mean 13.627 med 8.26 <90mean 2.480 TVF med 15.00 TVQ med 15.00 TV med 30.00 W/L/T 194/6/0 meandiff 51.323
+manual 60                    mean 13.117 med 8.26 <90mean 2.517 TVF med 10.00 TVQ med 10.00 TV med 20.00 W/L/T 193/7/0 meandiff 51.833
+same sign vector 15=30: False 30=60: False ties both 100%: [(3, 0, 3), (0, 0, 0), (0, 0, 0), (0, 0, 0)]

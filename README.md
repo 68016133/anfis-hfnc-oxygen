@@ -10,8 +10,8 @@ Code, trained models, synthetic data and result files for:
 Every table in the article and its Supplementary Materials is produced by a script in
 this repository. `docs/extended-data.pdf` holds the material referred to in the article
 as the Extended Data file (electrical-safety and EMC bench measurements, estimation
-workflows, response surfaces, Bland–Altman plots, per-stratum errors, the gate-S table
-and the tabulated trajectory).
+workflows, response surfaces, Bland–Altman plots, per-stratum errors, the gate-S table,
+the tabulated trajectory and the device-to-module serial link).
 
 ## Data
 
@@ -62,13 +62,14 @@ docs/                          Supplementary Materials and Extended Data (PDF)
 | Table V, synthetic estimation (10-fold CV, 8 baselines), Suppl. Table S1, Fig. S1 | `revision/cv_estimation.py` | `revision/cv_estimation.json` |
 | Table V, real-data estimation; Suppl. S6 | `revision/real_estimation.py` | `revision/real_estimation.json` |
 | Table VI, closed loop on the unseen test cohort | `revision/final_closed_loop.py` | `revision/final_closed_loop.json` |
-| PI tuning, target-band sweep (Section III-D, Suppl. Table S8) | `revision/control_experiments.py` | `revision/control_experiments.json` |
+| Integral-controller tuning, target-band sweep (Section III-D, Suppl. Table S8) | `revision/control_experiments.py` | `revision/control_experiments.json` |
 | Real titration quality incl. non-response breakdown (Section III-C, Suppl. S6, Table S6) | `revision/mimic_titration_quality.py` | `revision/mimic_titration_quality.json` |
 | Flow and shunt in real data (Suppl. Table S7) | `revision/mimic_shunt_dynamics.py` | `revision/mimic_shunt_dynamics.json` |
 | Recruitment sensitivity (Suppl. Table S2) | `sensitivity_recruitment.py` | `simulation/sensitivity_recruitment.json` |
 | Controller ablation (Suppl. Table S3) | `ablation.py`, `check_variant_d.py` | `ablation/` |
-| Robustness incl. PI (Suppl. Table S4) | `robustness.py`, `revision/robustness_with_pi.py` | `simulation/robustness.json`, `revision/robustness_with_pi.json` |
+| Robustness incl. the integral controller (Suppl. Table S4) | `robustness.py`, `revision/robustness_with_pi.py` | `simulation/robustness.json`, `revision/robustness_with_pi.json` |
 | Pre-specified optimisation gates (Suppl. S5, Table S5) | `revision/gate_optimize_anfis.py`, `revision/gate_v2_optimize_anfis.py`, `revision/gate_v2_norecruit.py`, `revision/check_rules.py`, `revision/gate_s_safety_layer.py` | `revision/gate_*.json`, `revision/check_rules.json` |
+| Checks made after the main runs: separate proportional term (Suppl. S5), time in the 88–92 % band, cohort counts and per-group R² | `revision/posthoc_checks_26Dec/*.py` | `revision/posthoc_checks_26Dec/*.txt` |
 | Representative trajectory (Suppl. Fig. S2) | `evaluate_workload.py` | `simulation/representative.npz` |
 
 Run every script from `src/`, e.g.
@@ -84,6 +85,18 @@ python paper_tables/make_supp_revision.py  # -> paper_tables/output/
 
 All scripts are seeded. Cohorts: seed 42 (first submission), 7 (tuning), 11 (gate
 validation), 20261115 (final test cohort, used once).
+
+### Name of the conventional controller
+
+The tuned conventional controller in the article is an **integral controller**: its output
+is an FiO₂ *rate* proportional to the filtered SpO₂ error, which the simulator accumulates
+into the FiO₂ command. The code and result files written before December 2026 call it
+"PI" (`pi_ctrl`, `robustness_with_pi`, the key `PI (kp=…)`), and there `kp` is the integral
+gain *k*ᵢ of the article. These names are kept so that the recorded file hashes and the
+stored results stay valid. A controller with a true proportional term is compared in
+`revision/posthoc_checks_26Dec/check_cl.py`.
+
+`check_real.py` in the same folder needs the credentialed MIMIC-IV cohort (see below).
 
 ### Pre-specified gates
 
@@ -120,11 +133,11 @@ recruitment term, which the real data do not support (`revision/final_closed_loo
 | Strategy | Time in band, mean % | Time SpO₂ < 90 %, mean % |
 |---|---|---|
 | ANFIS controller | 75.2 | 11.9 |
-| PI controller (tuned on a separate cohort) | 78.5 | 11.6 |
+| Integral controller (tuned on a separate cohort) | 78.5 | 11.6 |
 | Manual, every 5 min | 75.6 | 12.9 |
 | Manual, every 15 / 30 / 60 min | 63.3 / 51.6 / 45.2 | 18.3 / 23.3 / 26.7 |
 
-The conventional PI controller holds the band best; the ANFIS controller matches
+The conventional integral controller holds the band best; the ANFIS controller matches
 five-minute manual titration and outperforms titration every 15–60 minutes. With the
 recruitment term switched on, the same script reproduces the first submission's setting.
 
